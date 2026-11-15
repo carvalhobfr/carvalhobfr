@@ -84,8 +84,8 @@ I have worked on TVI Player since **Nov 2021**. Since then it has grown from **h
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=carvalhobfr&amp;hide_border=true&amp;background=00000000&amp;ring=FAFAFA&amp;fire=FAFAFA&amp;currStreakNum=FAFAFA&amp;sideNums=FAFAFA&amp;currStreakLabel=FAFAFA&amp;sideLabels=A1A1AA&amp;dates=8B8B95">
-  <img src="https://streak-stats.demolab.com?user=carvalhobfr&amp;hide_border=true&amp;background=00000000&amp;ring=09090B&amp;fire=09090B&amp;currStreakNum=09090B&amp;sideNums=09090B&amp;currStreakLabel=09090B&amp;sideLabels=52525B&amp;dates=71717A" alt="GitHub contribution streak for carvalhobfr" width="495">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=carvalhobfr&amp;hide_border=true&amp;background=00000000&amp;ring=FAFAFA&amp;fire=FAFAFA&amp;currStreakNum=FAFAFA&amp;sideNums=FAFAFA&amp;currStreakLabel=FAFAFA&amp;sideLabels=A1A1AA&amp;dates=8B8B95&amp;v=2">
+  <img src="https://streak-stats.demolab.com?user=carvalhobfr&amp;hide_border=true&amp;background=00000000&amp;ring=09090B&amp;fire=09090B&amp;currStreakNum=09090B&amp;sideNums=09090B&amp;currStreakLabel=09090B&amp;sideLabels=52525B&amp;dates=71717A&amp;v=2" alt="GitHub contribution streak for carvalhobfr" width="495">
 </picture>
 
 <picture>
