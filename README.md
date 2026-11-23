@@ -89,8 +89,8 @@ I have worked on TVI Player since **Nov 2021**. Since then it has grown from **h
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=06bacf6b">
-  <img src="assets/snake-light.svg?v=122bfb46" alt="Contribution graph of carvalhobfr, eaten by a snake" width="720">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=85f26162">
+  <img src="assets/snake-light.svg?v=c40ca958" alt="Contribution graph of carvalhobfr, eaten by a snake" width="720">
 </picture>
 
 </div>
